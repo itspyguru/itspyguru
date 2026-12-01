@@ -32,9 +32,9 @@ the runner always plays the current year.
 ### 💾 Now playing
 
 <!-- NOW:START -->
-- ▸ **[tg-api](https://github.com/itspyguru/tg-api)** · Few APIs for pyguru telegram channel · <sub>saved today</sub>
-- ▸ **[python-from-scratch](https://github.com/itspyguru/python-from-scratch)** · Backend systems built from scratch in Python, one folder per itsPyguru video: Redis-style cache, load balancer · <sub>saved today</sub>
-- ▸ **[python-load-balancer-health-checks](https://github.com/itspyguru/python-load-balancer-health-checks)** · A Python load balancer from scratch: round-robin across 3 FastAPI backends, a background health-check loop, and a real kill-a-server test · <sub>saved 36 days ago</sub>
+- ▸ **[Web-Scrapers](https://github.com/itspyguru/Web-Scrapers)** · A collection of web scapers i built over time · <sub>saved today</sub>
+- ▸ **[SecScripts](https://github.com/itspyguru/SecScripts)** · A collection of cybersecurity scripts · <sub>saved today</sub>
+- ▸ **[gesture-canvas](https://github.com/itspyguru/gesture-canvas)** · hand gestured drawing canvas · <sub>saved today</sub>
 <!-- NOW:END -->
 
 ### 🎮 Controls
