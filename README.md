@@ -32,9 +32,9 @@ the runner always plays the current year.
 ### 💾 Now playing
 
 <!-- NOW:START -->
-- ▸ **[Web-Scrapers](https://github.com/itspyguru/Web-Scrapers)** · A collection of web scapers i built over time · <sub>saved today</sub>
-- ▸ **[SecScripts](https://github.com/itspyguru/SecScripts)** · A collection of cybersecurity scripts · <sub>saved today</sub>
-- ▸ **[gesture-canvas](https://github.com/itspyguru/gesture-canvas)** · hand gestured drawing canvas · <sub>saved today</sub>
+- ▸ **[Web-Scrapers](https://github.com/itspyguru/Web-Scrapers)** · A collection of web scapers i built over time · <sub>saved yesterday</sub>
+- ▸ **[SecScripts](https://github.com/itspyguru/SecScripts)** · A collection of cybersecurity scripts · <sub>saved yesterday</sub>
+- ▸ **[gesture-canvas](https://github.com/itspyguru/gesture-canvas)** · hand gestured drawing canvas · <sub>saved yesterday</sub>
 <!-- NOW:END -->
 
 ### 🎮 Controls
