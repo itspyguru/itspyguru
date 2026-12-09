@@ -32,9 +32,9 @@ the runner always plays the current year.
 ### 💾 Now playing
 
 <!-- NOW:START -->
-- ▸ **[python-from-scratch](https://github.com/itspyguru/python-from-scratch)** · Backend systems built from scratch in Python, one folder per itsPyguru video: Redis-style cache, load balancer · <sub>saved yesterday</sub>
-- ▸ **[Web-Scrapers](https://github.com/itspyguru/Web-Scrapers)** · A collection of web scapers i built over time · <sub>saved 6 days ago</sub>
-- ▸ **[SecScripts](https://github.com/itspyguru/SecScripts)** · A collection of cybersecurity scripts · <sub>saved 6 days ago</sub>
+- ▸ **[python-from-scratch](https://github.com/itspyguru/python-from-scratch)** · Backend systems built from scratch in Python, one folder per itsPyguru video: Redis-style cache, load balancer · <sub>saved today</sub>
+- ▸ **[Web-Scrapers](https://github.com/itspyguru/Web-Scrapers)** · A collection of web scapers i built over time · <sub>saved 7 days ago</sub>
+- ▸ **[SecScripts](https://github.com/itspyguru/SecScripts)** · A collection of cybersecurity scripts · <sub>saved 7 days ago</sub>
 <!-- NOW:END -->
 
 ### 🎮 Controls
