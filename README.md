@@ -32,9 +32,9 @@ the runner always plays the current year.
 ### 💾 Now playing
 
 <!-- NOW:START -->
-- ▸ **[python-from-scratch](https://github.com/itspyguru/python-from-scratch)** · Backend systems built from scratch in Python, one folder per itsPyguru video: Redis-style cache, load balancer · <sub>saved today</sub>
-- ▸ **[Web-Scrapers](https://github.com/itspyguru/Web-Scrapers)** · A collection of web scapers i built over time · <sub>saved 11 days ago</sub>
-- ▸ **[SecScripts](https://github.com/itspyguru/SecScripts)** · A collection of cybersecurity scripts · <sub>saved 11 days ago</sub>
+- ▸ **[sketchbook-subq](https://github.com/itspyguru/sketchbook-subq)** · Type a sentence, get a Manim animation; or point it at a repo and get a narrated explainer. SubQ Savant reads the whole Manim library (690k tokens) before it writes. #BuiltWithSavant · <sub>saved today</sub>
+- ▸ **[python-from-scratch](https://github.com/itspyguru/python-from-scratch)** · Backend systems built from scratch in Python, one folder per itsPyguru video: Redis-style cache, load balancer · <sub>saved yesterday</sub>
+- ▸ **[Web-Scrapers](https://github.com/itspyguru/Web-Scrapers)** · A collection of web scapers i built over time · <sub>saved 12 days ago</sub>
 <!-- NOW:END -->
 
 ### 🎮 Controls
