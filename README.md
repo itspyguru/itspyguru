@@ -33,8 +33,8 @@ the runner always plays the current year.
 
 <!-- NOW:START -->
 - ▸ **[python-from-scratch](https://github.com/itspyguru/python-from-scratch)** · Backend systems built from scratch in Python, one folder per itsPyguru video: Redis-style cache, load balancer · <sub>saved today</sub>
-- ▸ **[production-ai-agents](https://github.com/itspyguru/production-ai-agents)** · Production Grade AI Agents with Python: a 14-episode course. One AI support agent from a single file to Google Cloud Run. git checkout epNN for each episode · <sub>saved 2 days ago</sub>
-- ▸ **[sketchbook-subq](https://github.com/itspyguru/sketchbook-subq)** · Type a sentence, get a Manim animation; or point it at a repo and get a narrated explainer. SubQ Savant reads the whole Manim library (690k tokens) before it writes. #BuiltWithSavant · <sub>saved 6 days ago</sub>
+- ▸ **[production-ai-agents](https://github.com/itspyguru/production-ai-agents)** · Production Grade AI Agents with Python: a 14-episode course. One AI support agent from a single file to Google Cloud Run. git checkout epNN for each episode · <sub>saved 3 days ago</sub>
+- ▸ **[sketchbook-subq](https://github.com/itspyguru/sketchbook-subq)** · Type a sentence, get a Manim animation; or point it at a repo and get a narrated explainer. SubQ Savant reads the whole Manim library (690k tokens) before it writes. #BuiltWithSavant · <sub>saved 7 days ago</sub>
 <!-- NOW:END -->
 
 ### 🎮 Controls
